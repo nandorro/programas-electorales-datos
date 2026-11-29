@@ -1,6 +1,6 @@
 // Service worker: la app funciona sin conexión una vez abierta.
-const VER = "pe-v19";
-const SHELL = ["./", "index.html", "data.js", "programas.js", "manifest.webmanifest", "icon-192.png", "lib/pdf.min.js", "lib/pdf.worker.min.js"];
+const VER = "pe-v20";
+const SHELL = ["./", "index.html", "data.js", "programas.js", "resultados.js", "manifest.webmanifest", "icon-192.png", "lib/pdf.min.js", "lib/pdf.worker.min.js"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VER).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

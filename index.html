@@ -66,6 +66,12 @@ mark{background:#ffd54f66;color:inherit;border-radius:3px;padding:0 1px}
   <p class="note" style="margin:8px 0 0">Abre la web de resultados del Ministerio del Interior (necesita internet). El 29-N los primeros datos de voto salen a partir de las 21:00, hora peninsular. Son provisionales.</p>
 </section>
 
+<section id="resultados" class="card">
+  <button class="go" id="resbtn" style="background:#2e7d32">🔄 Sincronizar resultados (barras y %)</button>
+  <p class="note" id="resmsg" style="margin:8px 0 0"></p>
+  <div id="resbox"></div>
+</section>
+
 <section id="dia" class="card" style="border:2px solid #f9a825">
   <b>📅 Se vota el domingo 29 de noviembre</b>
   <ul class="note" style="margin:8px 0 0;padding-left:18px">
@@ -117,6 +123,7 @@ mark{background:#ffd54f66;color:inherit;border-radius:3px;padding:0 1px}
 
 <script src="data.js"></script>
 <script src="programas.js"></script>
+<script src="resultados.js"></script>
 <script>
 let shown = [], selected = new Set(), topic = null;
 const $ = id => document.getElementById(id);
